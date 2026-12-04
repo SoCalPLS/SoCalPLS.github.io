@@ -11,7 +11,7 @@ languages and systems researchers in Southern California.
 
 This winter, we'll meet at [UCLA](ucla) in the 
 [Engineering VI building](https://share.google/5fu9quE9xjaxKWmtL)
-on Friday, February 5th, 2027.
+on Friday, February 26th, 2027.
 
 Stay tuned for more info, including abstract submission, and workshop registration.
 
